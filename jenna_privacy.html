@@ -22,7 +22,7 @@
         }
         
         h1 {
-            color: #007AFF;
+            color: #005bbd;
             margin-bottom: 10px;
             font-size: 28px;
         }
@@ -65,8 +65,9 @@
         }
         
         a {
-            color: #007AFF;
-            text-decoration: none;
+            color: #005bbd;
+            text-decoration: underline;
+            overflow-wrap: anywhere;
         }
         
         a:hover {
@@ -75,75 +76,33 @@
     </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p class="effective-date">Effective Date: January 1, 2025</p>
-    
-    <p>Chat with Jenna ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
-    
-    <h2>Information We Collect</h2>
-    <p>We collect minimal information necessary to provide our services:</p>
-    <ul>
-        <li><strong>Device Identifier:</strong> We collect a unique device identifier (UUID) for authentication purposes. This identifier is generated locally on your device and does not contain personal information.</li>
-        <li><strong>Chat Messages:</strong> Messages you send within the app are stored to provide conversation history and AI-powered responses.</li>
-        <li><strong>Usage Data:</strong> We track basic usage metrics such as message counts and feature usage to improve the app experience.</li>
-    </ul>
-    
-    <h2>How We Use Your Information</h2>
-    <p>We use the collected information to:</p>
-    <ul>
-        <li>Authenticate your device and maintain your session</li>
-        <li>Provide AI-powered chat responses</li>
-        <li>Store and display your conversation history</li>
-        <li>Enforce daily message limits</li>
-        <li>Improve app functionality and user experience</li>
-        <li>Provide customer support when needed</li>
-    </ul>
-    
-    <h2>AI Processing</h2>
-    <p>Your messages are processed using OpenAI's GPT technology to generate responses. Message content is sent to OpenAI's servers for processing but is not used to train their models. We do not share your personal information with OpenAI beyond what is necessary for generating responses.</p>
-    
-    <h2>Data Storage and Security</h2>
-    <p>Your data is stored securely on our servers with industry-standard encryption. We implement appropriate technical and organizational measures to protect your information against unauthorized access, alteration, disclosure, or destruction.</p>
-    <ul>
-        <li>Authentication tokens are stored securely on your device</li>
-        <li>Server communications are encrypted using HTTPS</li>
-        <li>We do not sell or share your data with third parties for marketing purposes</li>
-    </ul>
-    
-    <h2>Data Retention</h2>
-    <p>We retain your chat history and account information for as long as you use the app. You may request deletion of your data by contacting us at the email address below.</p>
-    
-    <h2>Third-Party Services</h2>
-    <p>We use the following third-party services:</p>
-    <ul>
-        <li><strong>OpenAI:</strong> For AI-powered chat responses</li>
-        <li><strong>Mixpanel:</strong> For anonymous usage analytics</li>
-    </ul>
-    <p>These services have their own privacy policies governing the use of your information.</p>
-    
-    <h2>Children's Privacy</h2>
-    <p>Our app is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
-    
-    <h2>Your Rights</h2>
-    <p>You have the right to:</p>
-    <ul>
-        <li>Access your personal information</li>
-        <li>Request correction of inaccurate data</li>
-        <li>Request deletion of your data</li>
-        <li>Opt-out of analytics tracking</li>
-    </ul>
-    
-    <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Effective Date" at the top of this policy. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-    
-    <h2>Contact Us</h2>
-    <div class="contact-section">
-        <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us at:</p>
-        <p>
-            <strong>Email:</strong> <a href="mailto:support@cochinescu.com">support@cochinescu.com</a><br>
-            <strong>App Name:</strong> Chat with Jenna<br>
-            <strong>Developer:</strong> Sebastian Cochinescu
-        </p>
-    </div>
+    <main>
+        <h1>Chat with Jenna privacy policy</h1>
+        <p class="effective-date">Updated <time datetime="2026-12-31">31 December 2026</time></p>
+        <p>Chat with Jenna is an AI companion for adults aged 18 and over. I’m Sebastian Cochinescu, the developer and data controller in Romania. Please keep passwords, health details and other sensitive information out of your messages.</p>
+        <p><a href="#delete">Request deletion of your account and chats</a> · <a href="https://cochinescu.com/ro/confidentialitate/#chat-with-jenna" lang="ro">În română</a></p>
+
+        <h2>How your chat works</h2>
+        <p>The app creates a random identifier on your device. My server uses it to set up a chat account without asking for your real name, email or phone number. The app keeps the identifier and sign-in token in secure storage and connects to the server over HTTPS.</p>
+        <p>The server saves your messages, Jenna’s replies and their timestamps so you can reopen your conversations. It counts messages for the daily allowance. Technical and moderation logs can include your IP address, device and app details, message excerpts and safety results to help investigate errors and abuse.</p>
+        <p>I send messages to OpenAI to screen for unsafe content, find relevant parts of your conversation and generate replies. OpenAI also receives earlier messages that provide context. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI’s API data controls</a> for its retention practices.</p>
+
+        <h2>What differs by platform</h2>
+        <p><strong>On iOS,</strong> Mixpanel receives usage events, errors, app and device identifiers and basic device information. It can estimate your city or region from the IP address of your internet connection. Apple processes optional subscription payments. RevenueCat uses an app user identifier and purchase information to check your subscription. I never receive your card details.</p>
+        <p><strong>On Android,</strong> the app waits for you to confirm you’re 18 or older and agree to how the chat uses your data before creating a chat account. It stores that choice on your device. If you report a reply, the app sends its message ID and the reason you choose. My server saves the reason and time with that reply for review. The Android app has no purchases and uses neither Mixpanel nor RevenueCat.</p>
+        <p>I don’t sell your personal data or share it for advertising.</p>
+
+        <h2 id="delete">Delete your account and chats</h2>
+        <p>I keep your account and history on the server until you request deletion. Removing the app leaves that data on the server. Your identifier and token may remain in the iOS Keychain.</p>
+        <div class="contact-section">
+            <p><a href="mailto:sebastian@cochinescu.com?subject=Delete%20my%20Chat%20with%20Jenna%20account%20and%20data">Email a deletion request</a> to <a href="mailto:sebastian@cochinescu.com">sebastian@cochinescu.com</a>. Include the app name and roughly when you used it. Please don’t send a password or login token.</p>
+            <p>I may ask for a detail to verify the account. Within one month, I delete your account, messages, associated reports and linked analytics and subscription records I control. See <a href="https://cochinescu.com/delete_request/">what may be kept and for how long</a>. Cancel any iOS subscription separately with Apple.</p>
+        </div>
+
+        <h2>Your rights</h2>
+        <p>I process data to provide the chat, history and subscriptions you request under Article 6(1)(b) of the GDPR. I rely on my legitimate interests in running a reliable, affordable and safe service for analytics, daily limits, moderation and security under Article 6(1)(f). OpenAI, Mixpanel and RevenueCat may process data in the United States under the safeguards in their data processing terms.</p>
+        <p>You can ask for access, correction, deletion, a portable copy or restricted processing, or object to processing based on legitimate interests. Contact me at <a href="mailto:sebastian@cochinescu.com">sebastian@cochinescu.com</a>. I reply within one month. You can also complain to <a href="https://www.dataprotection.ro/">Romania’s data protection authority</a> or the authority where you live.</p>
+        <p>See the <a href="https://cochinescu.com/privacy/#chat-with-jenna">full app privacy policy</a> for more information about the service providers and how to exercise your rights.</p>
+    </main>
 </body>
 </html>
